@@ -1,0 +1,13 @@
+name = "Polytone"
+filename = "polytone-1.21-5.3.8-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e9814fe5f81b66e1017a74ba5f8df1669b9ac2b4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9519538
+project-id = 958094
