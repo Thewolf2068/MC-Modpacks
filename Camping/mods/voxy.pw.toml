@@ -1,0 +1,8 @@
+name = "Voxy"
+filename = "voxy-0.2.16-beta+1.21.11.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Thewolf2068/MC-Modpacks/refs/heads/main/Camping/jars/voxy.jar"
+hash-format = "sha256"
+hash = "7f8226cf64a4f5dc064e1075965714b718ac5f42fb28f826135a37c64e66e10b"

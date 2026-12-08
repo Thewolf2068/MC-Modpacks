@@ -406,5 +406,6 @@ hash = "ee64c404ff16f99eff1a2488f0c424aac3b1447f4b1d1687b25367c76d1f9950"
 metafile = true
 
 [[files]]
-file = "mods/voxy-0.2.16-beta+1.21.11.jar"
-hash = "7f8226cf64a4f5dc064e1075965714b718ac5f42fb28f826135a37c64e66e10b"
+file = "mods/voxy.pw.toml"
+hash = "0f6c32fb4b46dd7b725fcd4d365251879ad7bf415137b49191f879a94d79b9e1"
+metafile = true
