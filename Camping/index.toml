@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "4ef4b978815ab78a1f2cd55f3710e3cbb3e1ad712d00648ae4ad032568d24363"
+hash = "18e5023860d9c0aeafd6c900ee074ec5fbba62a87db3d07e8a514632b498bf4f"
 metafile = true
 
 [[files]]
@@ -277,7 +277,7 @@ metafile = true
 
 [[files]]
 file = "mods/polytone.pw.toml"
-hash = "96132b587cbb6a8f92294a4c1ad25091d851ffe18ebef06916e8f4aa63767e30"
+hash = "40e0078e438cfd93872fd440821ef4d370676991f9c4c4d198019f9448bf771f"
 metafile = true
 
 [[files]]
@@ -292,7 +292,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "20e007810d282394d8ebb0dc46a587b275e64ff1f159ffdb954272249f28bce7"
+hash = "4213ae57a4831180a0a2125c71adcfd129c6476298b9c32ca6491b407e697b59"
 metafile = true
 
 [[files]]
@@ -342,7 +342,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+hash = "abc285fb28b8df872e4c2bb31e04fc23e2724d9c84b4cb6fbc4320fc569c758f"
 metafile = true
 
 [[files]]

@@ -1,6 +1,6 @@
 name = "Polytone"
 filename = "polytone-1.21-5.3.8-neoforge.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"
