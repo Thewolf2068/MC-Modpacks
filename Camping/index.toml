@@ -1,14 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "curseforge_mods.txt"
-hash = "3862032a98ea818088eedc1aba32c300addadd7115a2bbb605f882acc4c9ea62"
-
-[[files]]
-file = "modrinth_mods.txt"
-hash = "efa78bc6d56c6a8adedbbf93bb161e7ac41308d0a1ce9f573d80cbbc251d6aac"
-
-[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "85bcba09006f69d4773850fce25726435e1aa429f2d495931f4364624db2d808"
 metafile = true
@@ -416,8 +408,3 @@ metafile = true
 [[files]]
 file = "mods/voxy-0.2.16-beta+1.21.11.jar"
 hash = "7f8226cf64a4f5dc064e1075965714b718ac5f42fb28f826135a37c64e66e10b"
-
-[[files]]
-file = "mods/voxy-seedgen.pw.toml"
-hash = "d9530c9fca47cd383d066a1fae06f56524b4311225d48d5b1eac7a9f6526aa89"
-metafile = true
