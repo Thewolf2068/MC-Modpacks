@@ -407,25 +407,25 @@ metafile = true
 
 [[files]]
 file = "mods/voxy.pw.toml"
-hash = "0f6c32fb4b46dd7b725fcd4d365251879ad7bf415137b49191f879a94d79b9e1"
+hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
 metafile = true
 
 [[files]]
 file = "resourcepacks/colourful-containers-gui.pw.toml"
-hash = "b765be6d80f5e5b62def017ad255ed59e769ecba39e58b22ef7e5ac9c7f602d4"
+hash = "7a24548b21ec84295143f33f6f58d351afe685f1539e2cb27c85dc45aa103929"
 metafile = true
 
 [[files]]
 file = "resourcepacks/enhanced-boss-bars.pw.toml"
-hash = "36fd61cc07f0427665959bd56531b33b5b6e153ea502badbb2b5d2fdad3beeab"
+hash = "fa1fe6c89a4014c8ced29c7c3af18b2ab9974505ef5c6bb4e32c2b5e806ecccb"
 metafile = true
 
 [[files]]
 file = "resourcepacks/rainbows-foliage.pw.toml"
-hash = "2deee87d21bb15f9ba6a2f88c0b9a73f99d8fd116b4aeb771761e792ee63478a"
+hash = "d802e04d3deb86feff1be8586b039525012b9f618ec7e04f9bd3fea6b92e4ff6"
 metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
-hash = "27654e2c28fc84bae0a3426d4cb5e08271f4f32f8682ab5a05ce896f763a51c3"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
 metafile = true
