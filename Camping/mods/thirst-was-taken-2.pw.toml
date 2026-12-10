@@ -1,0 +1,13 @@
+name = "Thirst Was Taken 2"
+filename = "ThirstWasTaken2-1.12.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7fae3ca48b36a9cf988992684c26909ab1d65216"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9696469
+project-id = 1700787

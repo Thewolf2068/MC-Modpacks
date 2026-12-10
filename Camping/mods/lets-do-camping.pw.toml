@@ -1,0 +1,13 @@
+name = "[Let's Do] Camping"
+filename = "letsdo-camping-neoforge-2.1.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "083a132482146d1c689cc5e7b7af1bbe6c945616"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9749728
+project-id = 1072398

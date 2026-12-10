@@ -1,0 +1,13 @@
+name = "Seamless Sleep"
+filename = "seamless-sleep-2.4.1+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8442ba37af05ca0bb452575a9ab6844dd28d83f3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7309951
+project-id = 1400761

@@ -86,8 +86,8 @@ hash = "19fc27f5e757666f1941531d84a6413be032367a34e795adba6b67a792a9557f"
 metafile = true
 
 [[files]]
-file = "mods/comforts.pw.toml"
-hash = "b66c76dd9148686b0bccc5166839892b2442197504510bd9cca1306755a18ad1"
+file = "mods/companions-mod.pw.toml"
+hash = "f9e086ee83e74f06a356e789ae0e5a61eb9db95aa4d566999858d4fdcfdbce70"
 metafile = true
 
 [[files]]
@@ -113,6 +113,11 @@ metafile = true
 [[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "c76891545fb28fbcd2c280cf451ad98a463f8a17a50e0eee8a33b3b410743711"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
 
 [[files]]
@@ -151,6 +156,11 @@ hash = "e7a5d6852befbfa5d45fb38046162142df8d4865fb8bcd5fa388e047ce206855"
 metafile = true
 
 [[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
+metafile = true
+
+[[files]]
 file = "mods/ferritecore.pw.toml"
 hash = "dff824171060c79b327a4880c2f0546c727a041a489ef3af643ec2dcd9cd0c48"
 metafile = true
@@ -168,6 +178,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
+metafile = true
+
+[[files]]
+file = "mods/healing-campfire.pw.toml"
+hash = "2df76dc786993b4ce0dfdd3d2f7119513e53b152b704449c7f8978550a5658a7"
 metafile = true
 
 [[files]]
@@ -206,6 +221,11 @@ hash = "c410f9944521f0ce90341eaa958c00ee6d396d68729b91248f6cf39d868eedfe"
 metafile = true
 
 [[files]]
+file = "mods/knight-lib.pw.toml"
+hash = "0828efd0d296fdca759d90e63d34982787fc0ed94f99f6473275b70c554b65bf"
+metafile = true
+
+[[files]]
 file = "mods/konkrete.pw.toml"
 hash = "e8ad4c0b1a01858f6d653672472641f24aeacf7d6fb3b63a4358157312381a76"
 metafile = true
@@ -223,6 +243,16 @@ metafile = true
 [[files]]
 file = "mods/legendary-tooltips.pw.toml"
 hash = "90884d8e75897120ad7e7a6fc4ad3ab2a08bcf050286a98cac27c7412e043a68"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-camping.pw.toml"
+hash = "29a050ffa24b0deca779aff94a8ecd4c571760b8369aea1a163b976067586ec7"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-foundation.pw.toml"
+hash = "1462d783a4cf72595fb4380717d9e399c57b5018aa8a1d662b1379b6fb9e7fbf"
 metafile = true
 
 [[files]]
@@ -256,6 +286,11 @@ hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
 metafile = true
 
 [[files]]
+file = "mods/naturalist.pw.toml"
+hash = "3203dddb4424b7f55a499831dc5517886e0061fc2c9aa7aedb908e32eeb3357b"
+metafile = true
+
+[[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
 metafile = true
@@ -268,6 +303,11 @@ metafile = true
 [[files]]
 file = "mods/nomadic-tents.pw.toml"
 hash = "844dd9483d589206b93298261d9cf643c604e4bed324c9b61bf32434ae3e9c0f"
+metafile = true
+
+[[files]]
+file = "mods/nomads-delight.pw.toml"
+hash = "edf95d98ca6e111386a401b8ae00a25a436532157ce1379a40cd3add26a1d26b"
 metafile = true
 
 [[files]]
@@ -296,6 +336,11 @@ hash = "4213ae57a4831180a0a2125c71adcfd129c6476298b9c32ca6491b407e697b59"
 metafile = true
 
 [[files]]
+file = "mods/reterraforged-from-the-ashes.pw.toml"
+hash = "4baaf3a40182d5889eeed22c80c94c4beb454047e33583a8571a3919dc69c97b"
+metafile = true
+
+[[files]]
 file = "mods/roughly-enough-items.pw.toml"
 hash = "3ca1a386b5c7e74db49d691017bf538aea04c0473715fd13f30c25ba77173fb7"
 metafile = true
@@ -313,6 +358,11 @@ metafile = true
 [[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "92d775fa3e0a9ffddbe066706ab18ee111216547b446e29a273d0131c2c95cdc"
+metafile = true
+
+[[files]]
+file = "mods/seamless-sleep.pw.toml"
+hash = "07425d288557b647d7070b2629b6991a8bcdc6e8a2cb8af9e7c498169a4e4ced"
 metafile = true
 
 [[files]]
@@ -343,11 +393,6 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "abc285fb28b8df872e4c2bb31e04fc23e2724d9c84b4cb6fbc4320fc569c758f"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-backpacks.pw.toml"
-hash = "ebff4934cc1da6a0c75492c385ba5203b5dcaf94a1707259b401d51e7e3aee0a"
 metafile = true
 
 [[files]]
@@ -391,6 +436,11 @@ hash = "f083c3cdf6aadc3b033e20ba8ccc929d5e1b86a0be50b05dc638d7f76dab5024"
 metafile = true
 
 [[files]]
+file = "mods/thirst-was-taken-2.pw.toml"
+hash = "b4d46630415dc2b9922209481f62b25c80e92db75d32dc7fe63d9af9e20325f9"
+metafile = true
+
+[[files]]
 file = "mods/treeliable.pw.toml"
 hash = "0597159757a8b2d6758c4a3a305d507baba0f548b0e92d066f2054a324e26517"
 metafile = true
@@ -408,6 +458,16 @@ metafile = true
 [[files]]
 file = "mods/voxy.pw.toml"
 hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "212a16441b218137cd27f9c7f8e5ad7de4d62aa761955bb4d08c7bddaf1e41d4"
+metafile = true
+
+[[files]]
+file = "mods/yungs-bridges.pw.toml"
+hash = "e2b37d3335592645c98c959adb4b09a79ba4d1dcbe0254995a437f68429f7e51"
 metafile = true
 
 [[files]]

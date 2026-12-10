@@ -1,0 +1,13 @@
+name = "Nomad's Delight"
+filename = "nomads_delight-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e30a6b49f9f258ff92ec990b53f01264ea355e8d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8497878
+project-id = 1589720
